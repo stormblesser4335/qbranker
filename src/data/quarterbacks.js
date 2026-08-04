@@ -5,7 +5,7 @@
 
 export const QUARTERBACKS = [
   { id: '2578570', name: "Jacoby Brissett", team: 'ARI', teamName: "Arizona Cardinals", color: '#a40227', alt: '#ffffff' },
-  { id: '4360423', name: "Michael Penix Jr.", team: 'ATL', teamName: "Atlanta Falcons", color: '#a71930', alt: '#000000' },
+  { id: '4241479', name: "Tua Tagovailoa", team: 'ATL', teamName: "Atlanta Falcons", color: '#a71930', alt: '#000000' },
   { id: '3916387', name: "Lamar Jackson", team: 'BAL', teamName: "Baltimore Ravens", color: '#29126f', alt: '#000000' },
   { id: '3918298', name: "Josh Allen", team: 'BUF', teamName: "Buffalo Bills", color: '#00338d', alt: '#d50a0a' },
   { id: '4685720', name: "Bryce Young", team: 'CAR', teamName: "Carolina Panthers", color: '#0085ca', alt: '#000000' },
@@ -23,7 +23,7 @@ export const QUARTERBACKS = [
   { id: '4038941', name: "Justin Herbert", team: 'LAC', teamName: "Los Angeles Chargers", color: '#0080c6', alt: '#ffc20e' },
   { id: '12483', name: "Matthew Stafford", team: 'LAR', teamName: "Los Angeles Rams", color: '#003594', alt: '#ffd100' },
   { id: '14880', name: "Kirk Cousins", team: 'LV', teamName: "Las Vegas Raiders", color: '#000000', alt: '#a5acaf' },
-  { id: '4241479', name: "Tua Tagovailoa", team: 'MIA', teamName: "Miami Dolphins", color: '#008e97', alt: '#fc4c02' },
+  { id: '4242512', name: "Malik Willis", team: 'MIA', teamName: "Miami Dolphins", color: '#008e97', alt: '#fc4c02' },
   { id: '4433970', name: "J.J. McCarthy", team: 'MIN', teamName: "Minnesota Vikings", color: '#4f2683', alt: '#ffc62f' },
   { id: '4431452', name: "Drake Maye", team: 'NE', teamName: "New England Patriots", color: '#002a5c', alt: '#c60c30' },
   { id: '4360689', name: "Tyler Shough", team: 'NO', teamName: "New Orleans Saints", color: '#d3bc8d', alt: '#000000' },

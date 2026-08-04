@@ -1,8 +1,8 @@
 # QB Hotness Rankings 2026
 
 Rank all 32 projected 2026 NFL starting quarterbacks by dragging them into
-order, then reveal how your Top 16 compares with The Seven's published Top 16
-from The Ringer Fantasy Football Show.
+order, then reveal how your Top 16 compares with the Ringer Fantasy Football
+Pod QB Hotness Rankings top 16.
 
 **Live:** https://stormblesser4335.github.io/qbranker/
 
@@ -17,7 +17,7 @@ backend: rankings persist to `localStorage`.
 depth-chart position come from ESPN's 2026 depth chart API, pulled 2026-08-04.
 Headshots are ESPN CDN PNGs, uniformly cropped, keyed on ESPN athlete id.
 
-`src/data/theSeven.js` holds The Seven's Top 16. The show revealed it four at a
+`src/data/ringerPod.js` holds the pod's Top 16. The show revealed it four at a
 time across four episodes and never published it in text, so entries are
 transcribed from the audio. Any slot still set to `name: null` is rendered as
 unconfirmed and excluded from the comparison; fill in the name and ESPN id and

@@ -1,4 +1,4 @@
-// The Seven's 2026 Hottest NFL QB Rankings, from The Ringer Fantasy Football Show.
+// The Ringer Fantasy Football Pod QB Hotness Rankings 2026, top 16.
 //
 // The list was revealed four at a time across four episodes and was never
 // published in text, so each entry below is transcribed from the episodes:
@@ -10,7 +10,7 @@
 // Entries with name: null are still missing. Fill in the name and the ESPN id
 // and the reveal screen picks them up with no other changes.
 
-export const THE_SEVEN = [
+export const RINGER_POD = [
   { rank: 1, name: 'Jalen Hurts', id: '4040715', team: 'PHI' },
   { rank: 2, name: 'Josh Allen', id: '3918298', team: 'BUF' },
   { rank: 3, name: 'Joe Burrow', id: '3915511', team: 'CIN' },
@@ -31,8 +31,8 @@ export const THE_SEVEN = [
   { rank: 16, name: 'Jaxson Dart', id: '4689114', team: 'NYG' },
 ]
 
-export const SEVEN_COMPLETE = THE_SEVEN.every((e) => e.name)
-export const SEVEN_MISSING = THE_SEVEN.filter((e) => !e.name).length
+export const POD_COMPLETE = RINGER_POD.every((e) => e.name)
+export const POD_MISSING = RINGER_POD.filter((e) => !e.name).length
 
 // Named on the show but ranked outside the top 20.
 export const OUTSIDE_TOP_20 = [

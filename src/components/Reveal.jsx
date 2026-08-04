@@ -1,12 +1,12 @@
 import { useState } from 'react'
 import { headshot } from '../data/quarterbacks.js'
 import {
-  THE_SEVEN,
-  SEVEN_COMPLETE,
-  SEVEN_MISSING,
+  RINGER_POD,
+  POD_COMPLETE,
+  POD_MISSING,
   OUTSIDE_TOP_20,
   HONORABLE_MENTIONS,
-} from '../data/theSeven.js'
+} from '../data/ringerPod.js'
 
 const SUFFIXES = new Set(['Jr.', 'Sr.', 'II', 'III', 'IV'])
 
@@ -97,20 +97,21 @@ function Row({ rank, name, team, id, color, tone, clue }) {
 export default function Reveal({ ranked, onBack }) {
   const mine = ranked.slice(0, 16)
   const mineNames = new Set(mine.map((q) => q.name))
-  const theirNames = new Set(THE_SEVEN.filter((e) => e.name).map((e) => e.name))
+  const theirNames = new Set(RINGER_POD.filter((e) => e.name).map((e) => e.name))
 
   const byName = new Map(ranked.map((q) => [q.name, q]))
 
   const matches = mine.filter((q) => theirNames.has(q.name))
   const onlyMine = mine.filter((q) => !theirNames.has(q.name))
-  const onlyTheirs = THE_SEVEN.filter((e) => e.name && !mineNames.has(e.name))
+  const onlyTheirs = RINGER_POD.filter((e) => e.name && !mineNames.has(e.name))
 
   return (
     <div className="rise-in px-4 pb-28">
       <div className="pt-5 pb-4 text-center">
         <h2 className="text-2xl font-black tracking-tight">The Reveal</h2>
-        <p className="mt-1 text-[13px] text-white/50">
-          Your Top 16 against The Seven&rsquo;s
+        <p className="mt-1 text-[13px] leading-snug text-white/50">
+          Your Top 16 against the Ringer Fantasy Football Pod QB Hotness
+          Rankings
         </p>
       </div>
 
@@ -132,9 +133,9 @@ export default function Reveal({ ranked, onBack }) {
         ))}
       </div>
 
-      {!SEVEN_COMPLETE && (
+      {!POD_COMPLETE && (
         <p className="mb-4 rounded-xl border border-amber-400/30 bg-amber-400/10 px-3 py-2 text-[12px] leading-snug text-amber-200/90">
-          {SEVEN_MISSING} of The Seven&rsquo;s 16 slots are still blank. The show
+          {POD_MISSING} of the pod&rsquo;s 16 slots are still blank. The show
           revealed them on air only, so those ranks are unconfirmed and are left
           out of the comparison.
         </p>
@@ -162,10 +163,10 @@ export default function Reveal({ ranked, onBack }) {
 
         <div>
           <h3 className="mb-2 px-1 text-[11px] font-bold uppercase tracking-widest text-white/45">
-            The Seven
+            Ringer Pod
           </h3>
           <ul className="flex flex-col gap-1.5">
-            {THE_SEVEN.map((e) => {
+            {RINGER_POD.map((e) => {
               const q = e.name ? byName.get(e.name) : null
               return (
                 <Row
@@ -202,7 +203,7 @@ export default function Reveal({ ranked, onBack }) {
           names={onlyMine.map((q) => q.name)}
         />
         <Bucket
-          title="Only in The Seven's Top 16"
+          title="Only in the Ringer Pod's Top 16"
           tone="theirs"
           names={onlyTheirs.map((e) => e.name)}
         />

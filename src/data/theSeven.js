@@ -16,8 +16,10 @@ export const THE_SEVEN = [
   { rank: 3, name: 'Joe Burrow', id: '3915511', team: 'CIN' },
   { rank: 4, name: 'Justin Herbert', id: '4038941', team: 'LAC' },
   { rank: 5, name: 'Dak Prescott', id: '2577417', team: 'DAL' },
-  { rank: 6, name: 'Tua Tagovailoa', id: '4241479', team: 'ATL' },
+  { rank: 6, name: 'Tua Tagovailoa', id: '4241479', team: 'MIA' },
   { rank: 7, name: 'Jordan Love', id: '4036378', team: 'GB' },
+  // Sanders is Cleveland's backup in this build, so he is not in the rankable
+  // 32 and will always land in "only theirs" on the reveal screen.
   { rank: 8, name: 'Shedeur Sanders', id: '4432762', team: 'CLE' },
   { rank: 9, name: null, id: null, team: null, clue: 'Another boyish cutie' },
   {

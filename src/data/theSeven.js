@@ -45,8 +45,8 @@ export const THE_SEVEN = [
   },
   { rank: 13, name: 'Brock Purdy', id: '4361741', team: 'SF' },
   { rank: 14, name: 'Jayden Daniels', id: '4426348', team: 'WSH' },
-  { rank: 15, name: null, id: null, team: null },
-  { rank: 16, name: null, id: null, team: null },
+  { rank: 15, name: 'Tyler Shough', id: '4360689', team: 'NO' },
+  { rank: 16, name: 'Jaxson Dart', id: '4689114', team: 'NYG' },
 ]
 
 export const SEVEN_COMPLETE = THE_SEVEN.every((e) => e.name)

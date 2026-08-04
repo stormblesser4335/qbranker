@@ -21,28 +21,10 @@ export const THE_SEVEN = [
   // Sanders is Cleveland's backup in this build, so he is not in the rankable
   // 32 and will always land in "only theirs" on the reveal screen.
   { rank: 8, name: 'Shedeur Sanders', id: '4432762', team: 'CLE' },
-  { rank: 9, name: null, id: null, team: null, clue: 'Another boyish cutie' },
-  {
-    rank: 10,
-    name: null,
-    id: null,
-    team: null,
-    clue: 'First-team All-Aura, breaks the top 10',
-  },
-  {
-    rank: 11,
-    name: null,
-    id: null,
-    team: null,
-    clue: 'A shocking salt-and-pepper DILF',
-  },
-  {
-    rank: 12,
-    name: null,
-    id: null,
-    team: null,
-    clue: 'The fourth and final former no. 1 pick in the pack',
-  },
+  { rank: 9, name: 'Caleb Williams', id: '4431611', team: 'CHI' },
+  { rank: 10, name: 'Baker Mayfield', id: '3052587', team: 'TB' },
+  { rank: 11, name: 'Matthew Stafford', id: '12483', team: 'LAR' },
+  { rank: 12, name: 'Bryce Young', id: '4685720', team: 'CAR' },
   { rank: 13, name: 'Brock Purdy', id: '4361741', team: 'SF' },
   { rank: 14, name: 'Jayden Daniels', id: '4426348', team: 'WSH' },
   { rank: 15, name: 'Tyler Shough', id: '4360689', team: 'NO' },

@@ -11,7 +11,7 @@ export const QUARTERBACKS = [
   { id: '4685720', name: "Bryce Young", team: 'CAR', teamName: "Carolina Panthers", color: '#0085ca', alt: '#000000' },
   { id: '4431611', name: "Caleb Williams", team: 'CHI', teamName: "Chicago Bears", color: '#0b1c3a', alt: '#e64100' },
   { id: '3915511', name: "Joe Burrow", team: 'CIN', teamName: "Cincinnati Bengals", color: '#fb4f14', alt: '#000000' },
-  { id: '3122840', name: "Deshaun Watson", team: 'CLE', teamName: "Cleveland Browns", color: '#472a08', alt: '#ff3c00' },
+  { id: '4432762', name: "Shedeur Sanders", team: 'CLE', teamName: "Cleveland Browns", color: '#472a08', alt: '#ff3c00' },
   { id: '2577417', name: "Dak Prescott", team: 'DAL', teamName: "Dallas Cowboys", color: '#002a5c', alt: '#b0b7bc' },
   { id: '4426338', name: "Bo Nix", team: 'DEN', teamName: "Denver Broncos", color: '#0a2343', alt: '#fc4c02' },
   { id: '3046779', name: "Jared Goff", team: 'DET', teamName: "Detroit Lions", color: '#0076b6', alt: '#bbbbbb' },
